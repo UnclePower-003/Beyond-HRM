@@ -1,0 +1,31 @@
+@import url(https://db.onlinewebfonts.com/c/9d6c09e0d6d061758dc9192cea2f7513?family=Tondo+W01+Bold);
+
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Tondo Regular";
+  src: url("https://db.onlinewebfonts.com/t/d7ac6e38f11861ad6870df3ac328acd3.eot");
+  src: url("https://db.onlinewebfonts.com/t/d7ac6e38f11861ad6870df3ac328acd3.eot?#iefix") format("embedded-opentype"),
+       url("https://db.onlinewebfonts.com/t/d7ac6e38f11861ad6870df3ac328acd3.woff2") format("woff2"),
+       url("https://db.onlinewebfonts.com/t/d7ac6e38f11861ad6870df3ac328acd3.woff") format("woff"),
+       url("https://db.onlinewebfonts.com/t/d7ac6e38f11861ad6870df3ac328acd3.ttf") format("truetype"),
+       url("https://db.onlinewebfonts.com/t/d7ac6e38f11861ad6870df3ac328acd3.svg#Tondo Regular") format("svg");
+}
+
+
+body {
+  font-family: "Tondo Regular", sans-serif;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;     
+}
+
+.clip-diagonal {
+  clip-path: polygon(15% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
